@@ -140,7 +140,7 @@ export default function App() {
               <div style={{ marginBottom: 6 }}><strong>App Name:</strong> Zorix</div>
               <div style={{ marginBottom: 6 }}><strong>Developer Location:</strong> Surat, Gujarat, India</div>
               <div><strong>Email:</strong>{" "}
-                <a href="mailto:support@zorix.com" style={{ color: "#075E54" }}>support@zorix.com</a>
+                <a href="mailto:info@igeektech.com" style={{ color: "#075E54" }}>info@igeektech.com</a>
               </div>
             </div>
             <p style={{ marginTop: 18, color: "#666", fontSize: 13 }}>
