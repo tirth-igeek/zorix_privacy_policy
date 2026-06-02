@@ -217,7 +217,7 @@ export default function App() {
           <Section title="11. Contact Us" last>
             <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
             <div style={{ background: "#f0faf8", border: "1px solid #c8e6e2", borderRadius: 8, padding: "18px 22px", marginTop: 14 }}>
-              <div style={{ marginBottom: 6 }}><strong>App Name:</strong> Zorix – WhatsApp Status Saver</div>
+              <div style={{ marginBottom: 6 }}><strong>App Name:</strong> Zorix – Status Saver & Direct Chat</div>
               <div style={{ marginBottom: 6 }}><strong>Developer:</strong> iGeek Tech</div>
               <div style={{ marginBottom: 6 }}><strong>Developer Location:</strong> Surat, Gujarat, India</div>
               <div><strong>Email:</strong>{" "}
